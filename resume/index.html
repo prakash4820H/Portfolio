@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jaya Prakash Pinninti — Resume</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%234ade80'/%3E%3C/svg%3E" />
+<style>
+:root {
+  --ink: #14181d;
+  --ink-2: #414a55;
+  --ink-3: #6b7683;
+  --line: #d9dee4;
+  --accent: #0d6b3d;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #eef1f4;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 11.1px;
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- screen toolbar ---------- */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #14181d;
+  color: #e8edf2;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+.bar p { margin: 0 auto 0 0; color: #a2adba; }
+.bar a {
+  color: #4ade80;
+  text-decoration: none;
+  border: 1px solid #2b323b;
+  border-radius: 999px;
+  padding: 5px 12px;
+  transition: border-color .2s, background .2s;
+}
+.bar a:hover { border-color: #4ade80; background: rgba(74, 222, 128, .1); }
+
+/* ---------- paper ---------- */
+.sheet {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 24px auto;
+  padding: 13mm 14mm;
+  background: #fff;
+  box-shadow: 0 20px 60px -30px rgba(15, 25, 35, .45);
+}
+
+header.top { border-bottom: 2px solid var(--ink); padding-bottom: 7px; }
+
+h1 {
+  margin: 0;
+  font-size: 23px;
+  letter-spacing: -.4px;
+  line-height: 1.1;
+}
+
+.role {
+  margin: 3px 0 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.contact {
+  margin: 6px 0 0;
+  font-size: 10.6px;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+.contact a { color: var(--ink-2); text-decoration: none; }
+.contact .sep { color: var(--ink-3); padding: 0 5px; }
+
+h2 {
+  margin: 6px 0 3px;
+  font-family: var(--mono);
+  font-size: 9.4px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+}
+
+.summary { margin: 6px 0 0; color: var(--ink-2); }
+
+ul { margin: 0; padding-left: 15px; }
+li { margin: 1px 0; color: var(--ink-2); }
+li::marker { color: var(--ink-3); }
+
+/* skills */
+.skills { display: grid; gap: 2px; margin-top: 6px; }
+.skill-row { display: grid; grid-template-columns: 106px 1fr; gap: 10px; }
+.skill-row dt {
+  font-family: var(--mono);
+  font-size: 10.6px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--ink-3);
+  padding-top: 1px;
+}
+.skill-row dd { margin: 0; color: var(--ink-2); }
+dl { margin: 0; }
+
+/* projects */
+.project { margin-top: 6px; }
+.project:first-of-type { margin-top: 4px; }
+.project-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.project-head h3 {
+  margin: 0;
+  font-size: 12.4px;
+  letter-spacing: -.1px;
+}
+.project-head span {
+  font-family: var(--mono);
+  font-size: 10.2px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.project .stack {
+  margin: 0 0 2px;
+  font-family: var(--mono);
+  font-size: 9.9px;
+  color: var(--accent);
+}
+.project ul { margin-top: 2px; }
+
+/* experience */
+.job { margin-top: 6px; }
+.job:first-of-type { margin-top: 4px; }
+.job-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.job-head h3 { margin: 0; font-size: 12.4px; letter-spacing: -.1px; }
+.job-head span {
+  font-family: var(--mono);
+  font-size: 10.2px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.job .org {
+  margin: 1px 0 3px;
+  font-size: 11.4px;
+  color: var(--ink-3);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 26px;
+}
+
+.edu h3 { margin: 0; font-size: 12.6px; }
+.edu p { margin: 1px 0 0; color: var(--ink-2); font-size: 11.6px; }
+
+footer.note {
+  margin-top: 14px;
+  padding-top: 7px;
+  border-top: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 9.6px;
+  color: var(--ink-3);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* ---------- print ---------- */
+@page { size: A4; margin: 10mm 11mm; }
+
+@media print {
+  body { background: #fff; font-size: 11.1px; line-height: 1.3; }
+  .bar { display: none !important; }
+  .sheet {
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+  a { color: inherit; }
+  h2, .project, .job, .edu { break-inside: avoid; }
+  footer.note { margin-top: 6px; padding-top: 5px; }
+}
+
+@media screen and (max-width: 700px) {
+  .sheet {
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 20px 16px;
+    box-shadow: none;
+  }
+  .two-col { grid-template-columns: 1fr; gap: 0; }
+  .skill-row { grid-template-columns: 1fr; gap: 0; }
+  .project-head, .job-head { flex-direction: column; gap: 1px; }
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <p>Press Ctrl+P (Cmd+P) and choose Save as PDF.</p>
+  <a href="../index.html">← Back to site</a>
+  <a href="JayaPrakashPinninti-Resume.pdf" download>Download PDF</a>
+</div>
+
+<main class="sheet">
+
+  <header class="top">
+    <h1>Jaya Prakash Pinninti</h1>
+    <p class="role">Junior AI Engineer — local inference &amp; desktop automation</p>
+    <p class="contact">
+      Rajahmundry, India
+      <span class="sep">·</span><a href="mailto:pinnintijayaprakash5661@gmail.com">pinnintijayaprakash5661@gmail.com</a>
+      <span class="sep">·</span><a href="https://prakash4820h.github.io/Portfolio/">prakash4820h.github.io/Portfolio</a>
+      <span class="sep">·</span><a href="https://github.com/prakash4820H">github.com/prakash4820H</a>
+    </p>
+  </header>
+
+  <h2>Summary</h2>
+  <p class="summary">
+    Junior engineer focused on running large language models on consumer hardware.
+    I measure what a 6&nbsp;GB laptop GPU can actually do, then build desktop software
+    around those limits. One year of commercial QA plus two years of self-directed
+    work in Python, TypeScript and C#.
+  </p>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div class="skill-row"><dt>AI runtime</dt><dd>Ollama, llama.cpp, GGUF, Q4_K_M / IQ quantisation, GPU layer offload, context and KV cache tuning</dd></div>
+    <div class="skill-row"><dt>Languages</dt><dd>Python, TypeScript, JavaScript, C#, C++, SQL</dd></div>
+    <div class="skill-row"><dt>Desktop</dt><dd>Electron, React, Vite, Tailwind, SQLite (incl. FTS5), Windows UI Automation, Playwright</dd></div>
+    <div class="skill-row"><dt>Data &amp; cloud</dt><dd>MySQL, PostgreSQL, benchmark harnesses, AWS Cloud Foundations, AWS Data Analytics</dd></div>
+  </dl>
+
+  <h2>Projects</h2>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>Mometh — local-first voice desktop assistant</h3>
+      <span>v0.2.0 · MIT · github.com/prakash4820H/DeskPilot</span>
+    </div>
+    <p class="stack">Electron · TypeScript · SQLite FTS5 · MCP</p>
+    <ul>
+      <li>Voice-driven Windows assistant with typed action contracts and approval cards that show the exact target before a sensitive step runs.</li>
+      <li>Ollama and LM Studio providers, cloud models optional, so the core path works offline. Local-only mode blocks cloud calls before the request leaves the machine.</li>
+      <li>MCP server with 10 read-only Windows tools on loopback only; every turn writes an action receipt and an audit entry.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>StorageHelper — Windows storage manager</h3>
+      <span>v1.2.0 · MIT · github.com/prakash4820H/StorageHelper</span>
+    </div>
+    <p class="stack">Python · SQLite · Windows API · Ollama</p>
+    <ul>
+      <li>Scans drives, finds duplicates and snapshot differences, then cleans safely: files are quarantined before removal, so a bad delete can be reversed.</li>
+      <li>Moves installed apps to another drive with junctions and rolls back when a step fails. Optional local planner; HTML and CSV reports record each action.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>Local inference benchmark harness</h3>
+      <span>Personal research · Python · Ollama API</span>
+    </div>
+    <ul>
+      <li>Measured prefill and decode throughput on an RTX 4050 Laptop (6&nbsp;GB, 192&nbsp;GB/s): 2B at ~103&nbsp;tok/s and 4B at ~55&nbsp;tok/s fully resident, 9B at ~11&nbsp;tok/s with <code>q8_0</code> KV and Flash Attention, and a dense 27B at 0.4&nbsp;tok/s because weights page from RAM.</li>
+      <li>Modeled the bandwidth ceiling per model size, which shows why 27B–35B dense models cannot reach 60&nbsp;tok/s here. Guarded the harness against warm-cache and stale-runner artefacts.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>QuickCart · WorldBox Unit Mod</h3>
+      <span>Live demo · C# mod</span>
+    </div>
+    <ul>
+      <li>QuickCart: storefront, filtering, deals pages and an admin dashboard with revenue and stock summaries. TypeScript and React, deployed on Vercel.</li>
+      <li>WorldBox Unit Mod: adds units, traits, statuses, items, a biome and new powers. Features came from player-facing problems found while testing the base game.</li>
+    </ul>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <h3>Quality Assurance Tester</h3>
+      <span>Aug 2024 — Aug 2025</span>
+    </div>
+    <p class="org">World Box · Remote</p>
+    <ul>
+      <li>Tested gameplay and release builds, and wrote defect reports developers used to prioritise stability fixes before release.</li>
+      <li>Reproduced issues across game states and documented steps, expected result and actual result for each report.</li>
+    </ul>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h2>Education</h2>
+      <div class="edu">
+        <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+        <p>Koneru Lakshmaiah University, Vaddeswaram</p>
+        <p>May 2020 — May 2024 · Specialisation in Data Science · GPA 7.88</p>
+      </div>
+    </div>
+    <div>
+      <h2>Certifications</h2>
+      <ul>
+        <li>AWS Academy Graduate — Cloud Foundations</li>
+        <li>AWS Academy Graduate — Data Analytics</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="note">
+    <span>References and code samples available on request.</span>
+    <span>Portfolio: prakash4820h.github.io/Portfolio</span>
+  </footer>
+
+</main>
+
+</body>
+</html>
