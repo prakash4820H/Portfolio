@@ -716,6 +716,14 @@ h2 {
   border: 1px solid var(--ink);
 }
 
+.case-figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+}
+
 .case-figure figcaption {
   margin-top: 8px;
   font: 400 11px/1.5 var(--mono);

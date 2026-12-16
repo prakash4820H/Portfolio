@@ -16,9 +16,9 @@ Plex Mono; licence in `assets/fonts/OFL.txt`). No external requests.
 
 | # | Case file | Media | Link |
 |---|---|---|---|
-| 1 | Mometh (Desktop app) | `assets/ph-mometh.jpg` (illustration) | None — private code, walkthrough on request |
+| 1 | Mometh (Desktop app) | `assets/ph-mometh.jpg` (illustration) + video `assets/demo/mometh-walkthrough.mp4` | None — private code, walkthrough on request |
 | 2 | StorageHelper (Open source) | `assets/ph-storage.jpg` (illustration) | GitHub: prakash4820H/StorageHelper |
-| 3 | ActorConnect (Team web app) | `.pr-tile` ink tile: "17" + 17 yellow ticks | None — private team code, walkthrough on request |
+| 3 | ActorConnect (Team web app) | `.pr-tile` ink tile: "17" + 17 yellow ticks + video `assets/demo/actorconnect-walkthrough.mp4` | None — private team code, walkthrough on request |
 | 4 | QuickCart (Live web app) | `assets/quickcart-storefront.jpg` + `assets/quickcart-admin.jpg` (real screenshots) | Live: quick-cart-five-psi.vercel.app |
 | 5 | WorldBox Unit Mod (Open source) | `assets/ph-worldbox.jpg` (illustration) | GitHub: prakash4820H/Unit-Mod-For-World-Box |
 | 6 | Local LLM benchmark (Personal lab) | CSS bar chart (103 / 55 / 11 / 0.4 tok/s) | None — code on request |
@@ -31,6 +31,13 @@ benchmark), and three use images drawn with PIL (`ph-mometh.jpg`, `ph-storage.jp
 figure caption on the page itself, so a reader is not misled into thinking they are the
 app UI. Replace them with real screenshots when you can and change the caption; the
 images should be 1200×700.
+
+**Demo videos:** two labelled animated walkthroughs sit under the Mometh and ActorConnect
+cards (`assets/demo/`). They are hand-built HTML animation pages captured frame by frame
+(25 fps, 1280×720, H.264 + AAC) with text-to-speech narration — not screen recordings.
+Each has a persistent on-screen label "Animated walkthrough — not a screen recording",
+and the caption on the page and the video end card say the same. Posters are
+`assets/demo/mometh-poster.jpg` and `assets/demo/actorconnect-poster.jpg`.
 
 One real QuickCart screenshot is on disk and unused: `assets/quickcart-deals.jpg`
 (cropped old capture). Add it as a gallery item if you want.
