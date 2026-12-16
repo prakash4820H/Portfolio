@@ -1,28 +1,39 @@
-# Project → card map
+# Project → case file map
 
-Notes on every card, stat and certificate on the page, and on the resume. Which repo
-it comes from, what is real, and what to replace.
+Notes on every case file, fact and certificate on the page, and on the resume. Which
+repo it comes from, what is real, and what to replace.
 
-**Card order on the page (7 cards):**
+**Page order:** hero (bug report No. 001 + rubber stamp) → 01 The short version (facts
+table) → 02 How I test (4 steps + "From the field" note about Creator Mode on The
+Universim) → 03 Case files (7 files) → 04 Work and school + What I work with → 05
+Certificates I can show → 06 Contact + footer colophon.
 
-| # | Card | Media | Link |
+**Look:** warm paper `#f6f4ee`, ink `#14120f`, signal red `#c92d19`, yellow `#ffd43b`,
+green `#0c7a41`. Fonts are self-hosted in `assets/fonts/` (Newsreader, Archivo, IBM
+Plex Mono; licence in `assets/fonts/OFL.txt`). No external requests.
+
+**Case files (7):**
+
+| # | Case file | Media | Link |
 |---|---|---|---|
-| 1 | Mometh (wide card) | `assets/ph-mometh.jpg` (illustration) | None — private code, walkthrough on request |
-| 2 | StorageHelper | `assets/ph-storage.jpg` (illustration) | GitHub: prakash4820H/StorageHelper |
-| 3 | ActorConnect | CSS gradient "AC" glyph | None — private team code, walkthrough on request |
-| 4 | QuickCart | `assets/quickcart-storefront.jpg` (real screenshot) | Live: quick-cart-five-psi.vercel.app |
-| 5 | WorldBox Unit Mod | `assets/ph-worldbox.jpg` (illustration) | GitHub: prakash4820H/Unit-Mod-For-World-Box |
-| 6 | Local LLM benchmark | CSS bar chart (103 / 55 / 11 / 0.4 tok/s) | None — code available on request |
-| 7 | Pixel art | `assets/pixel-art-sheet.jpg` (real sprites) | None — hobby |
+| 1 | Mometh (Desktop app) | `assets/ph-mometh.jpg` (illustration) | None — private code, walkthrough on request |
+| 2 | StorageHelper (Open source) | `assets/ph-storage.jpg` (illustration) | GitHub: prakash4820H/StorageHelper |
+| 3 | ActorConnect (Team web app) | `.pr-tile` ink tile: "17" + 17 yellow ticks | None — private team code, walkthrough on request |
+| 4 | QuickCart (Live web app) | `assets/quickcart-storefront.jpg` + `assets/quickcart-admin.jpg` (real screenshots) | Live: quick-cart-five-psi.vercel.app |
+| 5 | WorldBox Unit Mod (Open source) | `assets/ph-worldbox.jpg` (illustration) | GitHub: prakash4820H/Unit-Mod-For-World-Box |
+| 6 | Local LLM benchmark (Personal lab) | CSS bar chart (103 / 55 / 11 / 0.4 tok/s) | None — code on request |
+| 7 | Pixel art (Hobby) | `assets/pixel-art-sheet.jpg` (real sprites) | None — hobby |
 
-**Image status:** four cards show real images, one uses a CSS glyph, one uses a CSS
-chart, and three use images drawn with PIL (`ph-mometh.jpg`, `ph-storage.jpg`,
-`ph-worldbox.jpg`). Those three are labelled `Illustration` on the page itself, so a
-reader is not misled into thinking they are the app UI. Replace them when you can take
-real screenshots; remove the `ph-tag` span on that card when you do.
+**Image status:** three case files show real images (QuickCart storefront and admin,
+Pixel art sprites), one uses a CSS tile (ActorConnect), one uses a CSS chart (Local LLM
+benchmark), and three use images drawn with PIL (`ph-mometh.jpg`, `ph-storage.jpg`,
+`ph-worldbox.jpg`). Those three are labelled `Illustration — not a screenshot` in the
+figure caption on the page itself, so a reader is not misled into thinking they are the
+app UI. Replace them with real screenshots when you can and change the caption; the
+images should be 1200×700.
 
-Two extra real QuickCart screenshots are on disk and unused: `assets/quickcart-admin.jpg`
-and `assets/quickcart-deals.jpg`. Add them as a gallery if you want.
+One real QuickCart screenshot is on disk and unused: `assets/quickcart-deals.jpg`
+(cropped old capture). Add it as a gallery item if you want.
 
 ---
 
@@ -40,7 +51,8 @@ shows a port and 10 tools"). The local-only mode, approval cards, typed executio
 action receipts and audit trail are all described in the repo's docs.
 
 **To replace the image:** open the app, trigger a voice turn, capture the approval card
-or the settings panel (Win + Shift + S), save to `assets/ph-mometh.jpg` at 1200×700.
+or the settings panel (Win + Shift + S), save to `assets/ph-mometh.jpg` at 1200×700,
+and change the figcaption from "Illustration — not a screenshot of the app".
 
 ---
 
@@ -60,20 +72,21 @@ optional Ollama planner, HTML/CSV reports — all from the repo README and code.
 
 ---
 
-## 3. ActorConnect — no image (CSS glyph)
+## 3. ActorConnect — `.pr-tile` (CSS tile, no image)
 
 | | |
 |---|---|
 | Repo | `prakash4820H/Actor-s-hub` (private) |
 | Stack | React 19, TypeScript, Vite, Tailwind CSS |
-| Image | None. CSS gradient "AC" glyph. Card footer: private team code, walkthrough on request. |
+| Media | `.pr-tile`: ink panel with kicker, yellow "17", label and 17 tick marks (one per PR). `role="img"` with a full label. |
 
 Facts: Oct 2025 – May 2026 work on the app; 17 pull requests opened (sign-in/sign-up,
 profiles and photo upload, search filter bar, in-app media player, application page,
 testing). No public repo link on the page because the repo is private.
 
 **To replace:** run it locally (`npm install && npm run dev`), screenshot the search
-page, save as `assets/actorconnect.jpg` and swap the media block.
+page, save as `assets/actorconnect.jpg` (1200×700) and swap the `.pr-tile` block for a
+`.case-figure`.
 
 ---
 
@@ -83,9 +96,11 @@ page, save as `assets/actorconnect.jpg` and swap the media block.
 |---|---|
 | Repo | `prakash4820H/QuickCart` (private) |
 | Live | https://quick-cart-five-psi.vercel.app |
-| Image | Real screenshot, 1200×700, from the old site's `assets/projects/q1.png`. |
+| Storefront image | `assets/quickcart-storefront.jpg` — fresh headless Chrome capture of the live home page, 1200×700 (Dec 2026). |
+| Admin image | `assets/quickcart-admin.jpg` — old capture of the admin dashboard (revenue and stock cards). Edges are cropped in the source; retaking needs an admin login. |
+| Unused | `assets/quickcart-deals.jpg` — old cropped capture of the deals page. |
 
-Card links to the live site; the code is private (walkthrough on request).
+Case file links to the live site; the code is private (walkthrough on request).
 
 ---
 
@@ -142,14 +157,21 @@ frame. No UI in the frame.
 
 ---
 
-## Stats strip (hero)
+## Facts table (01 The short version)
 
-| Figure | Meaning |
-|---|---|
-| 2 | Desktop apps built (Mometh, StorageHelper) |
-| 2 | Game QA roles (WorldBox, Crytivo / The Universim) |
-| 17 | Pull requests on ActorConnect |
-| 4 | Verified certificates (see below) |
+| Row | Figure | Meaning |
+|---|---|---|
+| Shipped games tested | 2 | WorldBox (credited) and The Universim (Crytivo) |
+| Windows desktop apps built | 2 | Mometh, StorageHelper |
+| Pull requests on a team web app | 17 | ActorConnect, Oct 2025 – May 2026 |
+| Certificates I can show | 4 | See below |
+| Right now | — | Testing local LLMs on a 6 GB laptop GPU to find models good enough to build real projects on consumer hardware |
+
+## Hero and field note (writer's own words, kept as given)
+
+- Hero: "I find the bugs players hit. Then I build software that holds up." Stamp: "Tested like a player / VERIFIED / Reported like a pro".
+- Ticket bar: "Bug report — No. 001 · Reported by Jaya Prakash Pinninti · Rajahmundry, India · Open to work".
+- Field note (02 How I test): the Creator Mode story from The Universim — he enabled Creator Mode, the build broke, and the founder said testers are not supposed to use it because players never will; it defeats the purpose. Quoted in his own words.
 
 ## Certifications
 

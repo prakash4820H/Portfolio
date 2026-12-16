@@ -1,490 +1,585 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Jaya Prakash Pinninti — Software Engineer &amp; QA Tester</title>
-<meta name="description" content="Jaya Prakash Pinninti is a software engineer and QA tester. He finds bugs in PC games and builds desktop and web apps in Python, TypeScript and C#." />
+<title>Jaya Prakash Pinninti — Software Developer &amp; QA Tester</title>
+<meta name="description" content="I find the bugs players hit, then build software that holds up. Credited tester on WorldBox, QA tester on The Universim, builder of two Windows desktop tools." />
 <meta name="author" content="Jaya Prakash Pinninti" />
-<meta name="theme-color" content="#0a0c10" />
+<meta name="theme-color" content="#f6f4ee" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Jaya Prakash Pinninti — Software Engineer &amp; QA Tester" />
-<meta property="og:description" content="I test software, find bugs, and build desktop and web apps." />
+<meta property="og:title" content="Jaya Prakash Pinninti — Software Developer &amp; QA Tester" />
+<meta property="og:description" content="I find the bugs players hit. Then I build software that holds up." />
 <meta property="og:url" content="https://prakash4820h.github.io/Portfolio/" />
 <meta property="og:image" content="https://prakash4820h.github.io/Portfolio/assets/quickcart-storefront.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0c10'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%234ade80'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314120f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23ffd43b' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23c92d19'/%3E%3C/svg%3E" />
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="nav">
-  <a class="brand" href="#top">
-    <span class="dot" aria-hidden="true"></span>
-    <span>JP<span class="brand-dim">/Pinninti</span></span>
-  </a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#experience">Experience</a>
-    <a href="#work">Work</a>
-    <a href="#about">About</a>
-    <a href="#certifications">Certificates</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a class="btn btn-sm btn-primary" href="resume/JayaPrakashPinninti-Resume.pdf" download>Resume</a>
+<!-- rough ink filter for the rubber stamp -->
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="ink-rough">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="7" result="noise" />
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.6" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
+
+<header class="site-head" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Jaya Prakash Pinninti, back to top">
+      <span class="brand-mark" aria-hidden="true">JP</span>
+      <span class="brand-name">Jaya Prakash Pinninti</span>
+    </a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#how">How I test</a>
+        <a href="#cases">Case files</a>
+        <a href="#work">Work</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-ink btn-sm" href="resume/JayaPrakashPinninti-Resume.pdf" download>Resume</a>
+    </div>
+  </div>
 </header>
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="wrap hero-inner">
-      <p class="eyebrow reveal">Rajahmundry, India · Open to remote work and relocation</p>
-      <h1 class="reveal">
-        Jaya Prakash<br />Pinninti
-      </h1>
-      <p class="hero-line reveal">
-        I test software, find bugs, and build desktop and web apps.
-      </p>
-      <p class="hero-sub reveal">
-        QA tester on two PC games, WorldBox and The Universim. I build tools in
-        Python, TypeScript and C#, and I write C# mods for WorldBox.
-      </p>
-      <ul class="roles reveal" aria-label="Roles I am looking for">
-        <li>Software Developer</li>
-        <li>QA Engineer</li>
-        <li>Web Developer</li>
-        <li>Game Tester</li>
-      </ul>
-      <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="#work">See my work</a>
-        <a class="btn" href="https://github.com/prakash4820H" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="mailto:pinnintijayaprakash2003@gmail.com">Email me</a>
+  <!-- ============ HERO / BUG REPORT SHEET ============ -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="wrap">
+      <div class="ticket">
+        <span class="ticket-id">Bug report — No. 001</span>
+        <span class="ticket-meta">Reported by <strong>Jaya Prakash Pinninti</strong></span>
+        <span class="ticket-meta">Rajahmundry, India</span>
+        <span class="status"><i aria-hidden="true"></i>Open to work</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>
+            <span class="h1-big">I find the <span class="circled"><svg viewBox="0 0 240 96" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M20 56 C22 24 104 8 176 18 C216 24 234 46 218 66 C196 86 104 93 44 81 C13 75 4 56 26 38" /></svg><span class="circled-text">bugs</span></span><br />players hit.</span>
+            <span class="h1-small"><span class="marker">Then I build software that holds up.</span></span>
+          </h1>
+          <p class="hero-sub">
+            Jaya Prakash Pinninti — software developer and QA tester. I tested
+            WorldBox and The Universim, built two Windows desktop apps, and opened
+            17 pull requests on a team web app.
+          </p>
+          <div class="actions">
+            <a class="btn btn-ink" href="#cases">Read the case files</a>
+            <a class="btn btn-line" href="resume/JayaPrakashPinninti-Resume.pdf" download>Resume (PDF)</a>
+            <a class="text-link text-link-dark" href="mailto:pinnintijayaprakash2003@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <div class="stamp" aria-hidden="true">
+          <div class="stamp-inner">
+            <span class="stamp-top">Tested like a player</span>
+            <strong>VERIFIED</strong>
+            <span class="stamp-bottom">Reported like a pro</span>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="hero-fade" aria-hidden="true"></div>
   </section>
 
-  <!-- ============ STATS ============ -->
-  <section class="stats-band" aria-label="At a glance">
-    <div class="wrap stats">
-      <div class="stat reveal"><b>2</b><span>Desktop apps I built</span></div>
-      <div class="stat reveal"><b>2</b><span>Game QA roles</span></div>
-      <div class="stat reveal"><b>17</b><span>Pull requests on one team app</span></div>
-      <div class="stat reveal"><b>4</b><span>Verified certificates</span></div>
+  <!-- ============ 01 THE SHORT VERSION ============ -->
+  <section class="sheet" id="facts" aria-labelledby="facts-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="sec-top" aria-hidden="true"><span class="sec-no">01</span><span class="sec-rule"></span></div>
+        <h2 id="facts-h">The short version</h2>
+      </header>
+
+      <dl class="facts">
+        <div class="fact">
+          <dt>Shipped games tested</dt>
+          <dd><strong>2</strong><span>WorldBox, where I am in the credits, and The Universim (Crytivo)</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Windows desktop apps built</dt>
+          <dd><strong>2</strong><span>Mometh, a local-first voice assistant, and StorageHelper, open source</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Pull requests on a team web app</dt>
+          <dd><strong>17</strong><span>ActorConnect, Oct 2025 — May 2026</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Certificates I can show</dt>
+          <dd><strong>4</strong><span>Two AWS Academy, one AICTE–EduSkills internship, one NI LabVIEW course</span></dd>
+        </div>
+        <div class="fact fact-now">
+          <dt>Right now</dt>
+          <dd><span>Testing <mark>local LLMs</mark> on a 6 GB laptop GPU. I want to find models that are fast enough and good enough to build real projects with — on consumer hardware alone.</span></dd>
+        </div>
+      </dl>
     </div>
   </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section" id="experience">
+  <!-- ============ 02 HOW I TEST ============ -->
+  <section class="sheet" id="how" aria-labelledby="how-h">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="kicker">01 — Experience &amp; education</p>
-        <h2>Where I have worked and studied</h2>
-        <p class="sec-sub">Two game testing roles, one current, and a B.Tech degree in Electronics and Communication.</p>
+      <header class="sec-head">
+        <div class="sec-top" aria-hidden="true"><span class="sec-no">02</span><span class="sec-rule"></span></div>
+        <h2 id="how-h">How I test</h2>
+        <p class="sec-lead">I test the build a player actually gets. If a player cannot do it, it does not count.</p>
       </header>
 
-      <div class="timeline">
-        <article class="tl-item reveal">
-          <div class="tl-when">Oct 2026 — Present</div>
-          <div class="tl-what">
-            <h3>Playtester</h3>
-            <p class="tl-org">Crytivo · The Universim · Remote</p>
+      <ol class="steps">
+        <li>
+          <span class="step-no">01</span>
+          <h3>Reproduce</h3>
+          <p>Start clean: a new save or a fresh install. Write down every click that leads to the bug.</p>
+        </li>
+        <li>
+          <span class="step-no">02</span>
+          <h3>Shrink</h3>
+          <p>Cut the steps down until only the bug is left. Fewer steps means a faster fix.</p>
+        </li>
+        <li>
+          <span class="step-no">03</span>
+          <h3>Report</h3>
+          <p>Steps, expected result, actual result, a screenshot or a log. No guessing.</p>
+        </li>
+        <li>
+          <span class="step-no">04</span>
+          <h3>Verify</h3>
+          <p>Retest on the next build. Then check the fix did not break something else.</p>
+        </li>
+      </ol>
+
+      <figure class="field-note">
+        <figcaption>From the field — The Universim, 2026</figcaption>
+        <blockquote>“I switched on Creator Mode and the build fell apart. The founder told me why: testers are not supposed to use it, because players never will. It defeats the point. So now I test like a player, not like a developer.”</blockquote>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 03 CASE FILES ============ -->
+  <section class="sheet" id="cases" aria-labelledby="cases-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="sec-top" aria-hidden="true"><span class="sec-no">03</span><span class="sec-rule"></span></div>
+        <h2 id="cases-h">Case files</h2>
+        <p class="sec-lead">Seven things I built. Plain words, real screenshots where I have them, and no made-up numbers.</p>
+      </header>
+
+      <div class="cases">
+
+        <!-- File 01 · Mometh -->
+        <article class="case" id="case-mometh">
+          <div class="case-side">
+            <p class="case-no">File 01 <span>/ Desktop app</span></p>
+            <h3>Mometh</h3>
+            <p class="case-deck">A voice assistant that runs on your own PC — and asks before it touches anything.</p>
+            <ul class="case-meta">
+              <li>Electron · TypeScript · SQLite FTS5</li>
+              <li>Local models via Ollama or LM Studio</li>
+              <li>MCP server with 10 read-only Windows tools</li>
+              <li>Private code — walkthrough on request</li>
+            </ul>
+          </div>
+          <div class="case-main">
+            <figure class="case-figure">
+              <img src="assets/ph-mometh.jpg" alt="Abstract green and cyan sound rings drawn for a voice assistant" width="1200" height="700" loading="lazy" decoding="async" />
+              <figcaption>Illustration — not a screenshot of the app</figcaption>
+            </figure>
             <p>
-              I test pre-release builds of The Universim, a PC god game, and send
-              bug reports to the developer with steps to reproduce. The builds and
-              details are private under an NDA.
+              Speak or type a task and Mometh does it on your machine. Notes, memory
+              and search stay in a local SQLite database with full-text search, and
+              the assistant can run on Ollama or LM Studio so nothing has to leave
+              the laptop.
+            </p>
+            <p>
+              <strong>The hard part.</strong> Giving an AI real power on a computer
+              without letting it do damage. Every action goes through one typed gate
+              with a risk level. Risky steps stop and show the exact target for
+              approval. Every turn leaves a receipt and an audit trail, and actions
+              can be undone. I built it as a desktop app because a helper that can act
+              on its own needs a visible brake, not a hidden one.
             </p>
           </div>
         </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-when">2025</div>
-          <div class="tl-what">
-            <h3>QA Tester · Beta builds</h3>
-            <p class="tl-org">WorldBox · Remote</p>
+        <!-- File 02 · StorageHelper -->
+        <article class="case" id="case-storage">
+          <div class="case-side">
+            <p class="case-no">File 02 <span>/ Open source</span></p>
+            <h3>StorageHelper</h3>
+            <p class="case-deck">A Windows disk cleaner that makes sure it can give your files back.</p>
+            <ul class="case-meta">
+              <li>Python · SQLite · Windows API</li>
+              <li>v1.2.0 · MIT licence</li>
+            </ul>
+            <p class="case-links">
+              <a href="https://github.com/prakash4820H/StorageHelper" target="_blank" rel="noopener">Code on GitHub ↗</a>
+            </p>
+          </div>
+          <div class="case-main">
+            <figure class="case-figure">
+              <img src="assets/ph-storage.jpg" alt="Abstract cyan disk platters with green data blocks" width="1200" height="700" loading="lazy" decoding="async" />
+              <figcaption>Illustration — not a screenshot of the app</figcaption>
+            </figure>
             <p>
-              I tested private beta builds of WorldBox, a god-sim game. I found
-              gameplay bugs and console errors, wrote them up, and checked the fixes
-              in later builds. I am credited in the game for my testing work.
+              StorageHelper shows what is filling a drive: large files, duplicates,
+              old installers and apps that can move to another disk. Then it cleans
+              up. Files go to quarantine first instead of being deleted outright. When
+              it moves an installed app, it uses directory junctions and rolls every
+              step back if one fails.
+            </p>
+            <p>
+              <strong>Built for trust.</strong> Duplicate finder, before-and-after
+              snapshots, HTML and CSV reports that explain each action, and an
+              optional local planner that suggests a cleanup order. The code is open
+              source, so you can read every step before you run it.
             </p>
           </div>
         </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-when">2020 — 2024</div>
-          <div class="tl-what">
+        <!-- File 03 · ActorConnect -->
+        <article class="case" id="case-actorconnect">
+          <div class="case-side">
+            <p class="case-no">File 03 <span>/ Team web app</span></p>
+            <h3>ActorConnect</h3>
+            <p class="case-deck">A web app that connects actors with production houses. I opened 17 pull requests.</p>
+            <ul class="case-meta">
+              <li>React 19 · TypeScript · Vite · Tailwind</li>
+              <li>Oct 2025 — May 2026</li>
+              <li>Private team code — walkthrough on request</li>
+            </ul>
+          </div>
+          <div class="case-main">
+            <div class="pr-tile" role="img" aria-label="17 pull requests opened on ActorConnect between October 2025 and May 2026">
+              <span class="pr-kicker">Pull requests · ActorConnect</span>
+              <span class="pr-count">17</span>
+              <span class="pr-label">opened between Oct 2025 and May 2026</span>
+              <span class="pr-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <p>
+              ActorConnect is a hiring platform for film and video work. I joined the
+              team in October 2025 and worked on it until May 2026: sign-in and
+              sign-up, profiles and photo upload, the search filter bar, an in-app
+              media player, the application page, and tests.
+            </p>
+            <p>
+              <strong>Working in a team.</strong> Seventeen pull requests over eight
+              months means reviews, feedback and small fixes that had to fit code
+              other people also touched. The repo is private, so I am glad to walk
+              through the pull requests on a call.
+            </p>
+          </div>
+        </article>
+
+        <!-- File 04 · QuickCart -->
+        <article class="case" id="case-quickcart">
+          <div class="case-side">
+            <p class="case-no">File 04 <span>/ Live web app</span></p>
+            <h3>QuickCart</h3>
+            <p class="case-deck">A storefront with an admin dashboard, built, deployed and open right now.</p>
+            <ul class="case-meta">
+              <li>TypeScript · React · CSS · Vercel</li>
+              <li>Private code — walkthrough on request</li>
+            </ul>
+            <p class="case-links">
+              <a href="https://quick-cart-five-psi.vercel.app" target="_blank" rel="noopener">Open the live site ↗</a>
+            </p>
+          </div>
+          <div class="case-main">
+            <figure class="case-figure">
+              <a href="https://quick-cart-five-psi.vercel.app" target="_blank" rel="noopener" aria-label="Open the QuickCart live site">
+                <img src="assets/quickcart-storefront.jpg" alt="QuickCart storefront with the headline Shop Smart, Shop Fast with QuickCart and a SALE banner" width="1200" height="700" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Real screenshot — storefront</figcaption>
+            </figure>
+            <p>
+              QuickCart is an e-commerce shop: a product grid, filters, deals, a cart,
+              and an admin view with revenue and stock cards. A customer can browse
+              and add to the cart; an admin can see how the shop is doing.
+            </p>
+            <figure class="case-figure case-figure-second">
+              <img src="assets/quickcart-admin.jpg" alt="QuickCart admin dashboard with revenue and stock cards" width="1200" height="700" loading="lazy" decoding="async" />
+              <figcaption>Real screenshot — admin dashboard</figcaption>
+            </figure>
+            <p>
+              <strong>Shipped, not just built.</strong> It runs on Vercel, so you can
+              open it, click through the shop and check the pages yourself. That is
+              the fastest way to judge a web app.
+            </p>
+          </div>
+        </article>
+
+        <!-- File 05 · WorldBox Unit Mod -->
+        <article class="case" id="case-worldbox">
+          <div class="case-side">
+            <p class="case-no">File 05 <span>/ Open source</span></p>
+            <h3>WorldBox Unit Mod</h3>
+            <p class="case-deck">A C# mod that adds units, traits, statuses, items, a biome and new powers.</p>
+            <ul class="case-meta">
+              <li>C# · Oct–Nov 2024</li>
+              <li>Written while I was testing the game</li>
+            </ul>
+            <p class="case-links">
+              <a href="https://github.com/prakash4820H/Unit-Mod-For-World-Box" target="_blank" rel="noopener">Code on GitHub ↗</a>
+            </p>
+          </div>
+          <div class="case-main">
+            <figure class="case-figure">
+              <img src="assets/ph-worldbox.jpg" alt="Abstract isometric tile map with green markers" width="1200" height="700" loading="lazy" decoding="async" />
+              <figcaption>Illustration — not a screenshot of the mod</figcaption>
+            </figure>
+            <p>
+              Unit Mod is my own addition to WorldBox, a god-sim game. I wrote it in
+              C# while I was testing the game, and each feature started with something
+              I wanted to see in a run: a new unit, a trait, an item, a power, a
+              biome.
+            </p>
+            <p>
+              <strong>Reading a game from the inside.</strong> Testing showed me how
+              much a game is a set of systems talking to each other. Making a mod
+              taught me what breaks when one of those systems gets a new part. The
+              code is public, so you can read it or try it in your own game.
+            </p>
+          </div>
+        </article>
+
+        <!-- File 06 · Local LLM benchmark -->
+        <article class="case" id="case-bench">
+          <div class="case-side">
+            <p class="case-no">File 06 <span>/ Personal lab</span></p>
+            <h3>Local LLM benchmark</h3>
+            <p class="case-deck">What can a 6 GB laptop GPU actually run? I measured it.</p>
+            <ul class="case-meta">
+              <li>Python · Ollama · llama.cpp · CSV</li>
+              <li>RTX 4050 Laptop GPU, 6 GB</li>
+              <li>Code on request</li>
+            </ul>
+          </div>
+          <div class="case-main">
+            <figure class="case-figure">
+              <div class="chart-box" role="img" aria-label="Chart of local model speed in tokens per second: 2B model 103, 4B model 55, 9B model 11, 27B model 0.4.">
+                <div class="chart" aria-hidden="true">
+                  <div class="chart-col" style="--h:100%"><b>103</b><i></i></div>
+                  <div class="chart-col" style="--h:53%"><b>55</b><i></i></div>
+                  <div class="chart-col" style="--h:11%"><b>11</b><i></i></div>
+                  <div class="chart-col is-slow" style="--h:3%"><b>0.4</b><i></i></div>
+                </div>
+                <div class="chart-labels" aria-hidden="true">
+                  <span>2B</span><span>4B</span><span>9B</span><span>27B</span>
+                </div>
+              </div>
+              <figcaption>Tokens per second, measured on my laptop and saved to CSV</figcaption>
+            </figure>
+            <p>
+              I timed local language models on an RTX 4050 Laptop GPU with 6 GB of
+              memory, and saved every result to CSV so I could compare model sizes
+              and settings. The chart shows tokens per second on the same machine.
+            </p>
+            <p>
+              <strong>The short answer.</strong> Small models are usable; big ones
+              crawl. A 2B model ran at about 103 tokens per second. A 27B model
+              managed 0.4. That is why I keep testing the small ones closely — I want
+              to build real projects with local AI on the hardware people already
+              own.
+            </p>
+          </div>
+        </article>
+
+        <!-- File 07 · Pixel art -->
+        <article class="case" id="case-pixel">
+          <div class="case-side">
+            <p class="case-no">File 07 <span>/ Hobby</span></p>
+            <h3>Pixel art</h3>
+            <p class="case-deck">Sprites I drew myself, for the WorldBox mod and small game ideas.</p>
+            <ul class="case-meta">
+              <li>Aseprite · sprite sheets · animation</li>
+              <li>Walk, swim and attack frames</li>
+            </ul>
+          </div>
+          <div class="case-main">
+            <figure class="case-figure">
+              <img src="assets/pixel-art-sheet.jpg" alt="Pixel art sprites: an armoured dragon knight, a fire mage, a green mage and a dragon attack frame" width="1200" height="700" loading="lazy" decoding="async" />
+              <figcaption>Real sprites — drawn in Aseprite</figcaption>
+            </figure>
+            <p>
+              I draw pixel art in Aseprite: characters with walk, swim and attack
+              frames. Some of them ended up in my WorldBox mod; others are for small
+              game ideas I keep coming back to.
+            </p>
+            <p>
+              <strong>Why it belongs here.</strong> Pixel art is how I practise
+              detail. A sprite only has a few dozen pixels, so every one has to earn
+              its place. That is the same eye I use when I look at a game screen and
+              ask what looks wrong.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 WORK ============ -->
+  <section class="sheet" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="sec-top" aria-hidden="true"><span class="sec-no">04</span><span class="sec-rule"></span></div>
+        <h2 id="work-h">Work and school</h2>
+      </header>
+
+      <ol class="jobs">
+        <li class="job">
+          <p class="job-when">Oct 2026 — Present</p>
+          <div class="job-body">
+            <h3>QA Tester · The Universim</h3>
+            <p class="job-org">Crytivo · Remote</p>
+            <p>
+              I test pre-release builds of a PC god game and send bug reports with
+              steps to reproduce. Builds and details are private under an NDA.
+            </p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job-when">2025</p>
+          <div class="job-body">
+            <h3>QA Tester · WorldBox</h3>
+            <p class="job-org">WorldBox · Remote</p>
+            <p>
+              I tested private beta builds of a god-sim game, found gameplay bugs and
+              console errors, wrote them up, and checked the fixes in later builds. I
+              am credited in the game for my testing work.
+            </p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job-when">2020 — 2024</p>
+          <div class="job-body">
             <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
-            <p class="tl-org">Koneru Lakshmaiah University · Data Science specialisation</p>
+            <p class="job-org">Koneru Lakshmaiah University · Data Science specialisation</p>
             <p>CGPA 7.88. Graduated in 2024.</p>
           </div>
-        </article>
-      </div>
+        </li>
+      </ol>
+
+      <h3 class="sub-head">What I work with</h3>
+      <dl class="skills">
+        <div>
+          <dt>Languages</dt>
+          <dd>Python, TypeScript, JavaScript, C#, C++ (basic), SQL, HTML and CSS</dd>
+        </div>
+        <div>
+          <dt>Testing &amp; QA</dt>
+          <dd>Manual testing, beta and pre-release testing, bug reports, steps to reproduce, regression checks</dd>
+        </div>
+        <div>
+          <dt>Web &amp; desktop</dt>
+          <dd>React, Vite, Tailwind CSS, Electron, SQLite, Windows UI Automation, Playwright</dd>
+        </div>
+        <div>
+          <dt>AI &amp; local models</dt>
+          <dd>Ollama, LM Studio, llama.cpp, GGUF models, MCP tools, throughput benchmarks</dd>
+        </div>
+        <div>
+          <dt>Cloud &amp; data</dt>
+          <dd>MySQL, PostgreSQL, SQLite, AWS Academy Cloud Foundations, AWS Academy Data Analytics</dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd>Git, GitHub, VS Code, Aseprite</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
-  <!-- ============ WORK ============ -->
-  <section class="section section-alt" id="work">
+  <!-- ============ 05 CERTIFICATES ============ -->
+  <section class="sheet" id="certificates" aria-labelledby="certs-h">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="kicker">02 — Projects</p>
-        <h2>Things I built</h2>
-        <p class="sec-sub">
-          Desktop apps, web apps, a game mod and a benchmark script. Each card says
-          what kind of work it shows.
+      <header class="sec-head">
+        <div class="sec-top" aria-hidden="true"><span class="sec-no">05</span><span class="sec-rule"></span></div>
+        <h2 id="certs-h">Certificates I can show</h2>
+        <p class="sec-lead">Four certificates, all checkable. I only list what I can show proof for.</p>
+      </header>
+
+      <ol class="certs">
+        <li>
+          <span class="cert-date">16 May 2023 · 20 h</span>
+          <div>
+            <h3>AWS Academy Cloud Foundations</h3>
+            <p class="cert-org">AWS Academy Graduate</p>
+          </div>
+          <a class="cert-link" href="https://www.credly.com/go/YHhVCsb5" target="_blank" rel="noopener">Verify on Credly ↗</a>
+        </li>
+        <li>
+          <span class="cert-date">21 May 2023 · 7.5 h</span>
+          <div>
+            <h3>AWS Academy Data Analytics</h3>
+            <p class="cert-org">AWS Academy Graduate</p>
+          </div>
+          <a class="cert-link" href="https://www.credly.com/go/OZpxfi1c" target="_blank" rel="noopener">Verify on Credly ↗</a>
+        </li>
+        <li>
+          <span class="cert-date">May — Jul 2023 · 10 weeks</span>
+          <div>
+            <h3>Data Analytics Virtual Internship</h3>
+            <p class="cert-org">AICTE · EduSkills · supported by AWS Academy</p>
+            <p class="cert-id">Certificate ID f5b26ed0c1e0da206ee3b1d482d6be77</p>
+          </div>
+        </li>
+        <li>
+          <span class="cert-date">Feb — Mar 2022</span>
+          <div>
+            <h3>NI LabVIEW and NI CLAD exam training</h3>
+            <p class="cert-org">Aadhyaa Skills Research &amp; Development · course completed</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 06 CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="sec-top" aria-hidden="true"><span class="sec-no">06</span><span class="sec-rule"></span></div>
+        <h2 id="contact-h">Hire me to find the bugs.<br />Or to build the thing.</h2>
+        <p class="contact-lead">
+          Open to software developer, QA, web, desktop and game testing roles.
+          Remote work or relocation — I live in Rajahmundry, India. I answer email
+          quickly.
         </p>
       </header>
 
-      <div class="grid">
-
-        <!-- Mometh -->
-        <article class="card card-wide reveal">
-          <div class="card-media">
-            <img src="assets/ph-mometh.jpg" alt="Abstract green and cyan audio rings representing a voice assistant" width="1200" height="700" loading="lazy" decoding="async" />
-            <span class="ph-tag">Illustration</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>Mometh</h3>
-              <span class="badge">Desktop app</span>
-            </div>
-            <p class="card-sub">Local-first voice assistant for Windows 11</p>
-            <p>
-              Speak a task and the app does it on your own machine. Every action
-              passes one gate with a risk level. Sensitive steps stop and ask for
-              approval, with the exact target shown.
-            </p>
-            <ul class="ticks">
-              <li>Electron, TypeScript and SQLite FTS5 desktop app</li>
-              <li>Works with Ollama or LM Studio; cloud models are optional</li>
-              <li>MCP server with 10 read-only Windows tools</li>
-              <li>Action receipts and an audit trail for every turn</li>
-            </ul>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>Electron</li><li>TypeScript</li><li>SQLite FTS5</li><li>MCP</li>
-              </ul>
-              <p class="note">Private code · walkthrough on request</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- StorageHelper -->
-        <article class="card reveal">
-          <a class="card-media" href="https://github.com/prakash4820H/StorageHelper" target="_blank" rel="noopener" aria-label="StorageHelper on GitHub">
-            <img src="assets/ph-storage.jpg" alt="Abstract cyan disk platters with green data blocks" width="1200" height="700" loading="lazy" decoding="async" />
-            <span class="ph-tag">Illustration</span>
-          </a>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>StorageHelper</h3>
-              <span class="badge">Open source</span>
-            </div>
-            <p class="card-sub">Windows drive scanner, cleaner and app mover</p>
-            <p>
-              Finds what fills a disk, then removes it without losing data. Files go
-              to quarantine first. App moves use junctions and roll back when a step
-              fails.
-            </p>
-            <ul class="ticks">
-              <li>Duplicate finder and snapshot diff</li>
-              <li>Optional local Ollama planner for cleanup order</li>
-              <li>HTML and CSV reports with evidence for each action</li>
-            </ul>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>Python</li><li>SQLite</li><li>Windows API</li><li>Ollama</li>
-              </ul>
-              <a class="link" href="https://github.com/prakash4820H/StorageHelper" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- ActorConnect -->
-        <article class="card reveal">
-          <div class="card-media card-media-dark" aria-hidden="true">
-            <div class="media-glyph">
-              <span>AC</span>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>ActorConnect</h3>
-              <span class="badge">Team project</span>
-            </div>
-            <p class="card-sub">Web app that matches actors with production houses</p>
-            <p>
-              A hiring platform for film and video work. I worked on it from
-              Oct 2025 to May 2026 and opened 17 pull requests: sign-in and sign-up,
-              profiles and photo upload, search filters, an in-app media player and
-              the application page.
-            </p>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li>
-              </ul>
-              <p class="note">Private team code · walkthrough on request</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- QuickCart -->
-        <article class="card reveal">
-          <a class="card-media" href="https://quick-cart-five-psi.vercel.app" target="_blank" rel="noopener" aria-label="QuickCart live site">
-            <img src="assets/quickcart-storefront.jpg" alt="QuickCart storefront page with product hero and sale banner" width="1200" height="700" loading="lazy" decoding="async" />
-          </a>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>QuickCart</h3>
-              <span class="badge badge-live">Live</span>
-            </div>
-            <p class="card-sub">E-commerce storefront with an admin dashboard</p>
-            <p>
-              Product grid, filters, deals, a cart and an admin view with revenue and
-              stock cards. Deployed and running.
-            </p>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>TypeScript</li><li>React</li><li>CSS</li><li>Vercel</li>
-              </ul>
-              <div class="links">
-                <a class="link" href="https://quick-cart-five-psi.vercel.app" target="_blank" rel="noopener">Live <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-            <p class="note">Private code · walkthrough on request</p>
-          </div>
-        </article>
-
-        <!-- WorldBox mod -->
-        <article class="card reveal">
-          <a class="card-media" href="https://github.com/prakash4820H/Unit-Mod-For-World-Box" target="_blank" rel="noopener" aria-label="WorldBox Unit Mod on GitHub">
-            <img src="assets/ph-worldbox.jpg" alt="Abstract isometric tile map with green markers" width="1200" height="700" loading="lazy" decoding="async" />
-            <span class="ph-tag">Illustration</span>
-          </a>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>WorldBox Unit Mod</h3>
-              <span class="badge">Open source · C#</span>
-            </div>
-            <p class="card-sub">Game mod for WorldBox</p>
-            <p>
-              Adds new units, traits, statuses, items, a biome and powers to WorldBox.
-              I started it while I was testing the game, so each feature came from
-              something I found while playing.
-            </p>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>C#</li><li>Modding</li><li>Debugging</li>
-              </ul>
-              <a class="link" href="https://github.com/prakash4820H/Unit-Mod-For-World-Box" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Benchmark harness -->
-        <article class="card reveal">
-          <div class="card-media card-media-dark card-media-chart" aria-hidden="true">
-            <div class="chart">
-              <i style="--h:100%"></i><i style="--h:53%"></i><i style="--h:11%"></i><i style="--h:3%"></i>
-              <b>103</b><b>55</b><b>11</b><b>0.4</b>
-              <span>2B</span><span>4B</span><span>9B</span><span>27B</span>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>Local LLM benchmark</h3>
-              <span class="badge">Python</span>
-            </div>
-            <p class="card-sub">Measured what one laptop GPU can run</p>
-            <p>
-              Scripts that time local language models on an RTX 4050 Laptop GPU with
-              6&nbsp;GB of memory. Results go to CSV files, so I can compare model
-              sizes and settings. The chart shows tokens per second: a 2B model
-              reached about 103, and a 27B model only 0.4.
-            </p>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>Python</li><li>Ollama</li><li>llama.cpp</li><li>CSV</li>
-              </ul>
-              <p class="note">Code available on request</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Pixel art -->
-        <article class="card reveal">
-          <div class="card-media">
-            <img src="assets/pixel-art-sheet.jpg" alt="Pixel art sprites: an armoured knight, a fire mage, a green mage and a sword" width="1200" height="700" loading="lazy" decoding="async" />
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h3>Pixel art</h3>
-              <span class="badge">Hobby</span>
-            </div>
-            <p class="card-sub">Sprites and animation frames in Aseprite</p>
-            <p>
-              Character sprites with walk, swim and attack frames, drawn for the
-              WorldBox mod and small game ideas.
-            </p>
-            <div class="card-foot">
-              <ul class="tags">
-                <li>Aseprite</li><li>Sprite sheets</li><li>Animation</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ABOUT / SKILLS ============ -->
-  <section class="section" id="about">
-    <div class="wrap about-grid">
-      <div class="reveal">
-        <p class="kicker">03 — About</p>
-        <h2>I find bugs, then I build the fix</h2>
-        <p>
-          I studied Electronics and Communication at KL University with a Data
-          Science specialisation, and graduated in 2024.
-        </p>
-        <p>
-          I started testing games while I was a student. I tested beta builds for
-          WorldBox and wrote up the bugs I found. In October 2026 I signed an NDA to
-          playtest The Universim for Crytivo, and I still do that now. Testing
-          taught me to write a bug report a developer can act on: what I did, what
-          I expected, and what actually happened.
-        </p>
-        <p>
-          When I am not testing, I build tools. StorageHelper cleans a Windows drive
-          without losing files. Mometh runs a desktop assistant on your own machine.
-          On ActorConnect, a team web app, I built the sign-in, profile and search
-          features. I also write C# mods for WorldBox and draw pixel art for them.
-        </p>
-        <p>
-          I am looking for a software team where I can test, build and ship. I learn
-          quickly, I ask good questions, and I finish what I start.
-        </p>
+      <div class="contact-row">
+        <a class="big-mail" href="mailto:pinnintijayaprakash2003@gmail.com">pinnintijayaprakash2003@<wbr />gmail.com</a>
+        <button class="copy-btn" type="button" data-copy="pinnintijayaprakash2003@gmail.com" data-label="Copy email">Copy email</button>
       </div>
 
-      <div class="skills reveal">
-        <div class="skill-group">
-          <h3>Languages</h3>
-          <ul>
-            <li>Python</li><li>TypeScript</li><li>JavaScript</li>
-            <li>C#</li><li>C++ (basic)</li><li>SQL</li><li>HTML &amp; CSS</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Web &amp; desktop</h3>
-          <ul>
-            <li>React</li><li>Vite</li><li>Tailwind CSS</li>
-            <li>Electron</li><li>SQLite</li>
-            <li>Windows UI Automation</li><li>Playwright</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Testing &amp; QA</h3>
-          <ul>
-            <li>Manual testing</li><li>Beta and pre-release testing</li>
-            <li>Bug reports</li><li>Steps to reproduce</li>
-            <li>Regression checks</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>AI &amp; local models</h3>
-          <ul>
-            <li>Ollama</li><li>LM Studio</li><li>llama.cpp</li>
-            <li>GGUF models</li><li>MCP tools</li><li>Throughput benchmarks</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Cloud &amp; data</h3>
-          <ul>
-            <li>MySQL</li><li>PostgreSQL</li><li>SQLite</li>
-            <li>AWS Cloud Foundations</li><li>AWS Data Analytics</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Tools</h3>
-          <ul>
-            <li>Git</li><li>GitHub</li><li>VS Code</li><li>Aseprite</li>
-          </ul>
-        </div>
+      <div class="actions">
+        <a class="btn btn-paper" href="resume/JayaPrakashPinninti-Resume.pdf" download>Download resume (PDF)</a>
+        <a class="text-link" href="https://github.com/prakash4820H" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="text-link" href="https://www.linkedin.com/in/jaya-prakash-pinninti-8a67a0218/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
-  </section>
 
-  <!-- ============ CERTIFICATIONS ============ -->
-  <section class="section section-alt" id="certifications">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="kicker">04 — Certifications</p>
-        <h2>Certificates I can show</h2>
-        <p class="sec-sub">Two AWS Academy certificates, a 10-week data analytics internship, and NI LabVIEW training.</p>
-      </header>
-
-      <ul class="cert-grid">
-        <li class="cert reveal">
-          <p class="cert-date">16 May 2023 · 20 hours</p>
-          <h3>AWS Academy Cloud Foundations</h3>
-          <p class="cert-org">AWS Academy Graduate</p>
-          <a class="link" href="https://www.credly.com/go/YHhVCsb5" target="_blank" rel="noopener">Verify on Credly <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="cert reveal">
-          <p class="cert-date">21 May 2023 · 7.5 hours</p>
-          <h3>AWS Academy Data Analytics</h3>
-          <p class="cert-org">AWS Academy Graduate</p>
-          <a class="link" href="https://www.credly.com/go/OZpxfi1c" target="_blank" rel="noopener">Verify on Credly <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="cert reveal">
-          <p class="cert-date">May — July 2023 · 10 weeks</p>
-          <h3>Data Analytics Virtual Internship</h3>
-          <p class="cert-org">AICTE · EduSkills · supported by AWS Academy</p>
-          <p class="cert-id">Certificate ID f5b26ed0c1e0da206ee3b1d482d6be77</p>
-        </li>
-        <li class="cert reveal">
-          <p class="cert-date">Feb — Mar 2022</p>
-          <h3>NI LabVIEW and NI CLAD exam training</h3>
-          <p class="cert-org">Aadhyaa Skills Research &amp; Development · course completed</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="section section-contact" id="contact">
-    <div class="wrap">
-      <div class="contact-box reveal">
-        <p class="kicker">05 — Contact</p>
-        <h2>Open to software roles of any kind.</h2>
-        <p class="contact-sub">
-          Software developer, QA tester, web or desktop developer, game tester or
-          technical support. I am open to remote work and relocation, and I answer
-          email quickly.
+    <footer class="foot">
+      <div class="wrap foot-in">
+        <p>
+          No template, no page builder. Plain HTML, CSS and JS on GitHub Pages. Set
+          in Newsreader, Archivo and IBM Plex Mono, served from this site. No
+          trackers, no cookies.
         </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:pinnintijayaprakash2003@gmail.com">pinnintijayaprakash2003@<wbr>gmail.com</a>
-          <a class="btn" href="resume/JayaPrakashPinninti-Resume.pdf" download>Download resume (PDF)</a>
-        </div>
+        <a class="foot-top" href="#top">Back to top ↑</a>
       </div>
-    </div>
+    </footer>
   </section>
 
 </main>
-
-<footer class="foot">
-  <div class="wrap foot-inner">
-    <p>Built by hand. Plain HTML, CSS and JavaScript. No trackers.</p>
-    <ul class="foot-links">
-      <li><a href="https://github.com/prakash4820H" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/jaya-prakash-pinninti-8a67a0218/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="mailto:pinnintijayaprakash2003@gmail.com">Email</a></li>
-    </ul>
-  </div>
-</footer>
 
 <script src="script.js" defer></script>
 </body>
